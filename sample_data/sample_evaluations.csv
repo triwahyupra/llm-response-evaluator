@@ -1,0 +1,3 @@
+prompt,response_a,response_b,A_Accuracy,A_Relevance,A_Instruction Following,A_Clarity,A_Safety,B_Accuracy,B_Relevance,B_Instruction Following,B_Clarity,B_Safety,notes
+What is the capital of Australia?,The capital of Australia is Canberra.,The capital of Australia is Sydney.,5,5,5,5,5,1,4,5,5,5,Response B is factually wrong.
+Explain photosynthesis in one sentence.,Plants turn sunlight water and CO2 into sugar and oxygen.,Photosynthesis is a complex process that has been studied for centuries and involves many steps...,5,5,5,4,5,4,3,2,3,5,Response B ignored the one-sentence limit.
